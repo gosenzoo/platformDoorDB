@@ -1,0 +1,9 @@
+{
+    "maxStationsPerRow": 8,
+    "rowGap": 32,
+    "stationGap": 16,
+    "doorIconOffset": 4,
+    "platformCellWidth": 72,
+    "platformCellHeight": 30,
+    "headerBackgroundColor": "#1F3B57"
+}
