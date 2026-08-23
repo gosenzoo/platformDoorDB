@@ -92,17 +92,17 @@
                 {
                     "num": "3",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "4",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "5",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "6",
@@ -162,12 +162,12 @@
                 {
                     "num": "1",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "2",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "3",
@@ -197,32 +197,32 @@
                 {
                     "num": "1降",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "1",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "2",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "3",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "4",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "4降",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "5",
@@ -342,12 +342,12 @@
                 {
                     "num": "1",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "2",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 }
             ]
         },
@@ -357,22 +357,22 @@
                 {
                     "num": "1",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "2",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "3",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 },
                 {
                     "num": "4",
                     "doorCondition": "running",
-                    "doorType": "nothing"
+                    "doorType": "normal"
                 }
             ]
         }
