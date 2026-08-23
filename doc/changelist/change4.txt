@@ -1,0 +1,13 @@
+jsonデータの構造を変更します。
+路線情報と駅情報を分離します。固有のidを持った駅オブジェクトのリストが単体で存在し、路線情報は駅情報のidリストを持つ形にします。
+
+以下のフォーマットに変更
+
+■lines.json
+{(lineId　現在のjsonファイル名): {"lineName": string, "stationIdList": number[]}, (lineId): {}, ...}
+
+■stations.json
+{[{"stationId": number, "stationName": string, "platforms": (現在と同じフォーマット)}]}
+
+hankyu-kobe.jsonをこのフォーマットで作り直してください。
+もちろん、データを読む機能も合わせて変更してください。

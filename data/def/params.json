@@ -1,10 +1,10 @@
 {
     "rowMaxHeight": 200,
-    "rowMaxWidth": 1200,
+    "rowMaxWidth": 1400,
     "rowGap": 50,
     "stationGap": 30,
     "doorIconOffset": 2,
-    "platformCellWidth": 72,
+    "platformCellWidth": 100,
     "platformCellHeight": 30,
     "headerBackgroundColor": "#1F3B57"
 }

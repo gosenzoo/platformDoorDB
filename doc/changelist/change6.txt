@@ -1,0 +1,8 @@
+jsonの構造を変更します。
+鉄道会社で分けやすいよう変更します。
+
+まず、lines.json, stations.jsonを[operatorId(今はすべてhankyuとします)]フォルダ配下に移動します。platformDB配下にoperatorIdフォルダが並ぶ形です。
+lineId, stationIdは各operatorId内のローカルIDとして使用されます。operatorIdが異なればこれらのIDは重複を許容します。
+
+
+路線選択画面では、operatorIdごとにブロック分けして路線ボタンを表示してください。

@@ -3,6 +3,7 @@
     "schemed": {"explanation": "設置予定", "color": "#000055"},
     "construction": {"explanation": "工事中", "color": "#ffc03a"},
     "running": {"explanation": "稼働中", "color": "#52ff55"},
+    "wall": {"explanation": "固定柵(乗降不可)", "color": "#6e6e6e"},
 
     "header": {"explanation": "駅名見出し", "color": "#CCCCCC"}
 }

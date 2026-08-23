@@ -7,10 +7,10 @@ import ColorLegend from "@/components/ColorLegend";
 export default async function LinePage({
   params,
 }: {
-  params: Promise<{ lineId: string }>;
+  params: Promise<{ operatorId: string; lineId: string }>;
 }) {
-  const { lineId } = await params;
-  const lineData = getLineData(lineId);
+  const { operatorId, lineId } = await params;
+  const lineData = getLineData(operatorId, lineId);
 
   if (!lineData) {
     notFound();

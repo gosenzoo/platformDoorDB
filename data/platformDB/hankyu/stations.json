@@ -1,0 +1,532 @@
+[
+    {
+        "stationId": 1,
+        "stationName": "大阪梅田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "1降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "6", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "6降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "7", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "7降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "8", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "8降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "9", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "9降", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 2,
+        "stationName": "中津",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 3,
+        "stationName": "十三",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal"},
+            {"num": "5", "doorCondition": "running", "doorType": "normal"},
+            {"num": "6", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 4,
+        "stationName": "神崎川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 5,
+        "stationName": "園田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "construction", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "construction", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 6,
+        "stationName": "塚口",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 7,
+        "stationName": "武庫之荘",
+        "platforms": [
+            {"num": "1", "doorCondition": "construction", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "construction", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 8,
+        "stationName": "西宮北口",
+        "platforms": [
+            {"num": "1降", "doorCondition": "running", "doorType": "normal"},
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal"},
+            {"num": "4降", "doorCondition": "running", "doorType": "normal"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "6", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "7", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 9,
+        "stationName": "夙川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 10,
+        "stationName": "芦屋川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 11,
+        "stationName": "岡本",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 12,
+        "stationName": "御影",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 13,
+        "stationName": "六甲",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 14,
+        "stationName": "王子公園",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 15,
+        "stationName": "春日野道",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"}
+        ]
+    },
+    {
+        "stationId": 16,
+        "stationName": "神戸三宮",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal"}
+        ]
+    },
+    {
+        "stationId": 17,
+        "stationName": "三国",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 18,
+        "stationName": "庄内",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 19,
+        "stationName": "服部天神",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 20,
+        "stationName": "曽根",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 21,
+        "stationName": "岡町",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 22,
+        "stationName": "豊中",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"}
+        ]
+    },
+    {
+        "stationId": 23,
+        "stationName": "蛍池",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"}
+        ]
+    },
+    {
+        "stationId": 24,
+        "stationName": "石橋阪大前",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5降", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 25,
+        "stationName": "池田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 26,
+        "stationName": "川西能勢口",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal"}
+        ]
+    },
+    {
+        "stationId": 27,
+        "stationName": "雲雀丘花屋敷",
+        "platforms": [
+            {"num": "1", "doorCondition": "construction", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "construction", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "construction", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "construction", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 28,
+        "stationName": "山本",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 29,
+        "stationName": "中山観音",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 30,
+        "stationName": "売布神社",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 31,
+        "stationName": "清荒神",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 32,
+        "stationName": "宝塚",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 33,
+        "stationName": "南方",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 34,
+        "stationName": "崇禅寺",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 35,
+        "stationName": "淡路",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 36,
+        "stationName": "上新庄",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 37,
+        "stationName": "相川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 38,
+        "stationName": "正雀",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 39,
+        "stationName": "摂津市",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 40,
+        "stationName": "南茨木",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 41,
+        "stationName": "茨木市",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 42,
+        "stationName": "総持寺",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 43,
+        "stationName": "富田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 44,
+        "stationName": "高槻市",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal"}
+        ]
+    },
+    {
+        "stationId": 45,
+        "stationName": "上牧",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 46,
+        "stationName": "水無瀬",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 47,
+        "stationName": "大山崎",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 48,
+        "stationName": "西山天王山",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 49,
+        "stationName": "長岡天神",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 50,
+        "stationName": "西向日",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 51,
+        "stationName": "東向日",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 52,
+        "stationName": "洛西口",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 53,
+        "stationName": "桂",
+        "platforms": [
+            {"num": "C", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal"},
+            {"num": "5", "doorCondition": "running", "doorType": "normal"}
+        ]
+    },
+    {
+        "stationId": 54,
+        "stationName": "西京極",
+        "platforms": [
+            {"num": "1", "doorCondition": "construction", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "construction", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 55,
+        "stationName": "西院",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 56,
+        "stationName": "大宮",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 57,
+        "stationName": "烏丸",
+        "platforms": [
+            {"num": "1", "doorCondition": "construction", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "construction", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 58,
+        "stationName": "京都河原町",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal"}
+        ]
+    }
+]

@@ -14,6 +14,26 @@ export interface LineData {
   data: Station[];
 }
 
+// data/platformDB/stations.json の生データ形式
+export interface StationRecord {
+  stationId: number;
+  stationName: string;
+  platforms: Platform[];
+}
+
+// data/platformDB/lines.json の生データ形式(lineIdをキーとするオブジェクト)
+export interface LineRecord {
+  lineName: string;
+  stationIdList: number[];
+}
+
+export type LinesFile = Record<string, LineRecord>;
+
+// data/platformDB/[operatorId]/operatorInfo.json の生データ形式
+export interface OperatorInfo {
+  name: string;
+}
+
 export interface Params {
   rowMaxHeight: number;
   rowMaxWidth: number;
