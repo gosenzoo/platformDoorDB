@@ -15,7 +15,8 @@ export interface LineData {
 }
 
 export interface Params {
-  maxStationsPerRow: number;
+  rowMaxHeight: number;
+  rowMaxWidth: number;
   rowGap: number;
   stationGap: number;
   doorIconOffset: number;

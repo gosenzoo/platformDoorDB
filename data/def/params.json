@@ -1,7 +1,8 @@
 {
-    "maxStationsPerRow": 8,
-    "rowGap": 32,
-    "stationGap": 16,
+    "rowMaxHeight": 200,
+    "rowMaxWidth": 1200,
+    "rowGap": 50,
+    "stationGap": 30,
     "doorIconOffset": 2,
     "platformCellWidth": 72,
     "platformCellHeight": 30,

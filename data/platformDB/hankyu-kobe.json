@@ -10,7 +10,17 @@
                     "doorType": "nothing"
                 },
                 {
+                    "num": "1降",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
                     "num": "2",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
+                    "num": "2降",
                     "doorCondition": "nothing",
                     "doorType": "nothing"
                 },
@@ -20,7 +30,17 @@
                     "doorType": "nothing"
                 },
                 {
+                    "num": "3降",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
                     "num": "4",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
+                    "num": "4降",
                     "doorCondition": "nothing",
                     "doorType": "nothing"
                 },
@@ -30,7 +50,17 @@
                     "doorType": "nothing"
                 },
                 {
+                    "num": "5降",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
                     "num": "6",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
+                    "num": "6降",
                     "doorCondition": "nothing",
                     "doorType": "nothing"
                 },
@@ -40,12 +70,27 @@
                     "doorType": "nothing"
                 },
                 {
+                    "num": "7降",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
                     "num": "8",
                     "doorCondition": "nothing",
                     "doorType": "nothing"
                 },
                 {
+                    "num": "8降",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
                     "num": "9",
+                    "doorCondition": "nothing",
+                    "doorType": "nothing"
+                },
+                {
+                    "num": "9降",
                     "doorCondition": "nothing",
                     "doorType": "nothing"
                 }

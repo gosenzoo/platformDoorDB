@@ -1,15 +1,32 @@
 import type { ColorDef, LineData, Params, Station } from "@/lib/types";
+import { getStationWidth } from "@/lib/layout";
 import StationColumn from "./StationColumn";
 
 const LINE_THICKNESS = 2;
 const LINE_COLOR = "#555555";
 const STUB_LENGTH = 32;
 
-function chunk<T>(items: T[], size: number): T[][] {
-  const rows: T[][] = [];
-  for (let i = 0; i < items.length; i += size) {
-    rows.push(items.slice(i, i + size));
+// 左端からの幅合計を足していき、最大横幅を超える駅情報は次の行に送る
+function buildRows(stations: Station[], params: Params): Station[][] {
+  const rows: Station[][] = [];
+  let currentRow: Station[] = [];
+  let currentWidth = 0;
+
+  for (const station of stations) {
+    const stationWidth = getStationWidth(station, params);
+    const entryWidth = stationWidth + (currentRow.length > 0 ? params.stationGap : 0);
+
+    if (currentRow.length > 0 && currentWidth + entryWidth > params.rowMaxWidth) {
+      rows.push(currentRow);
+      currentRow = [station];
+      currentWidth = stationWidth;
+    } else {
+      currentRow.push(station);
+      currentWidth += entryWidth;
+    }
   }
+
+  if (currentRow.length > 0) rows.push(currentRow);
   return rows;
 }
 
@@ -37,7 +54,7 @@ export default function LineDiagram({
   params: Params;
   colorDef: ColorDef;
 }) {
-  const rows: Station[][] = chunk(lineData.data, params.maxStationsPerRow);
+  const rows = buildRows(lineData.data, params);
   // 連結線の高さ = 見出しセル(先頭セル)の中央高さ
   const connectorMarginTop = params.platformCellHeight / 2 - LINE_THICKNESS / 2;
 
