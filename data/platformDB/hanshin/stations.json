@@ -1,0 +1,456 @@
+[
+    {
+        "stationId": 1,
+        "stationName": "大阪梅田",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2021年10月使用開始"},
+            {"num": "1降", "doorCondition": "running", "doorType": "normal"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3降", "doorCondition": "running", "doorType": "normal"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道「ハンドブック阪神」(2026年版、ホームドア設置駅一覧・住吉駅供用開始の記載)", "url": "https://www.hanshin.co.jp/handbook/pdf/handbook_all.pdf"},
+            {"title": "阪神電気鉄道「安全報告書2026」ホームの安全対策(2025年度に甲子園駅全ホーム・元町駅・住吉駅・鳴尾・武庫川女子大前駅の設置完了、各駅のタイプ)", "url": "https://hanshin.co.jp/safety/report/pdf/2026/anzen_6.pdf"},
+            {"title": "鉄道チャンネル「阪神 大阪梅田駅 新1番線10/30供用開始」(新1番線の可動式ホーム柵使用開始)", "url": "https://tetsudo-ch.com/11864011.html"}
+        ]
+    },
+    {
+        "stationId": 2,
+        "stationName": "福島",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度内供用開始予定"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度内供用開始予定"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道ニュースリリース「2026年度 鉄道事業における設備投資計画について」(2026-05-20)", "url": "https://www.hanshin.co.jp/press/docs/20260520_tetsudo_toshi.pdf"},
+            {"title": "鉄道ファン railf.jp「阪神，2026年度の鉄道事業設備投資計画を発表」(2026-05-21)", "url": "https://railf.jp/news/2026/05/21/002000.html"}
+        ]
+    },
+    {
+        "stationId": 3,
+        "stationName": "野田",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度着手の野田駅改良工事で整備予定(時期未発表)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度着手の野田駅改良工事で整備予定(時期未発表)"},
+            {"num": "3", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度着手の野田駅改良工事で整備予定(時期未発表)"},
+            {"num": "4", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度着手の野田駅改良工事で整備予定(時期未発表)"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道ニュースリリース「2026年度 鉄道事業における設備投資計画について」(2026-05-20)", "url": "https://www.hanshin.co.jp/press/docs/20260520_tetsudo_toshi.pdf"}
+        ]
+    },
+    {
+        "stationId": 4,
+        "stationName": "淀川",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度内供用開始予定(2025年度にホームドア製作)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度内供用開始予定(2025年度にホームドア製作)"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道ニュースリリース「2026年度 鉄道事業における設備投資計画について」(2026-05-20)", "url": "https://www.hanshin.co.jp/press/docs/20260520_tetsudo_toshi.pdf"},
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 5,
+        "stationName": "姫島",
+        "platforms": [
+            {"num": "1", "doorCondition": "construction", "doorType": "normal", "comments": "2026年度内供用開始予定(設置工事契約済)"},
+            {"num": "2", "doorCondition": "construction", "doorType": "normal", "comments": "2026年度内供用開始予定(設置工事契約済)"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道ニュースリリース「2026年度 鉄道事業における設備投資計画について」(2026-05-20)", "url": "https://www.hanshin.co.jp/press/docs/20260520_tetsudo_toshi.pdf"},
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 6,
+        "stationName": "千船",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 7,
+        "stationName": "杭瀬",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"}
+        ],
+        "sources": [
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 8,
+        "stationName": "大物",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"},
+            {"num": "3", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"},
+            {"num": "4", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"}
+        ],
+        "sources": [
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 9,
+        "stationName": "尼崎",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2024年3月16日使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2024年2月17日使用開始"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "construction", "doorType": "nothing", "comments": "設置工事中(供用時期未発表)"},
+            {"num": "6", "doorCondition": "construction", "doorType": "nothing", "comments": "設置工事中(供用時期未発表)"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道ニュースリリース「ホームドアの設置を推進しています～2月17日(土)から尼崎駅(2番線)で供用を開始～～新たに甲子園駅(1・4番線)の設置に着手～」(2024-02-13)", "url": "https://www.hanshin.co.jp/press/detail/003847.html"},
+            {"title": "鉄道ファン railf.jp「阪神，尼崎駅1番線ホームドアの供用を3月16日から開始」(2024-03-12)", "url": "https://railf.jp/news/2024/03/12/104200.html"},
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 10,
+        "stationName": "出屋敷",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 11,
+        "stationName": "尼崎センタープール前",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 12,
+        "stationName": "武庫川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 13,
+        "stationName": "鳴尾・武庫川女子大前",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2026年2月7日使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2026年2月7日使用開始"}
+        ],
+        "sources": [
+            {"title": "阪神電車【公式】X投稿「鳴尾・武庫川女子大前駅 ホームドアの供用を開始しました」(2026年2月)", "url": "https://x.com/hanshin_pr/status/2021147133240631443"},
+            {"title": "阪神電気鉄道「安全報告書2026」ホームの安全対策(2025年度に甲子園駅全ホーム・元町駅・住吉駅・鳴尾・武庫川女子大前駅の設置完了、各駅のタイプ)", "url": "https://hanshin.co.jp/safety/report/pdf/2026/anzen_6.pdf"}
+        ]
+    },
+    {
+        "stationId": 14,
+        "stationName": "甲子園",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2025年2月1日使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "rope", "comments": "2026年3月20日使用開始"},
+            {"num": "3", "doorCondition": "running", "doorType": "rope", "comments": "2026年3月使用開始"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal", "comments": "2025年3月8日使用開始"},
+            {"num": "4降", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道「安全報告書2026」ホームの安全対策(2025年度に甲子園駅全ホーム・元町駅・住吉駅・鳴尾・武庫川女子大前駅の設置完了、各駅のタイプ)", "url": "https://hanshin.co.jp/safety/report/pdf/2026/anzen_6.pdf"},
+            {"title": "阪神電気鉄道ニュースリリース「ホームドアの設置を推進しています～2月17日(土)から尼崎駅(2番線)で供用を開始～～新たに甲子園駅(1・4番線)の設置に着手～」(2024-02-13)", "url": "https://www.hanshin.co.jp/press/detail/003847.html"},
+            {"title": "鉄道コム「阪神 甲子園駅1番線 ホームドア 運用(2025年2月1日～)」", "url": "https://www.tetsudo.com/event/53290/"},
+            {"title": "号外NET西宮市「3月8日から、阪神甲子園駅4番線ホームのホームドアが供用開始」(2025-03-08)", "url": "https://nishinomiya.goguynet.jp/2025/03/08/homedoor_250308/"},
+            {"title": "号外NET西宮市「阪神甲子園駅2番ホームのホームドアが、3月20日から供用開始」(2026-03-21、現地写真)", "url": "https://nishinomiya.goguynet.jp/2026/03/21/hanshin_260321/"},
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 15,
+        "stationName": "久寿川",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"}
+        ],
+        "sources": [
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 16,
+        "stationName": "今津",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 17,
+        "stationName": "西宮",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度内供用開始予定"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "nothing", "comments": "今後整備予定(時期未発表)"},
+            {"num": "3", "doorCondition": "schemed", "doorType": "nothing", "comments": "今後整備予定(時期未発表)"},
+            {"num": "4", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度内供用開始予定"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道ニュースリリース「2026年度 鉄道事業における設備投資計画について」(2026-05-20)", "url": "https://www.hanshin.co.jp/press/docs/20260520_tetsudo_toshi.pdf"},
+            {"title": "鉄道ファン railf.jp「阪神，2026年度の鉄道事業設備投資計画を発表」(2026-05-21)", "url": "https://railf.jp/news/2026/05/21/002000.html"}
+        ]
+    },
+    {
+        "stationId": 18,
+        "stationName": "香櫨園",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 19,
+        "stationName": "打出",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 20,
+        "stationName": "芦屋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 21,
+        "stationName": "深江",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 22,
+        "stationName": "青木",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 23,
+        "stationName": "魚崎",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "nothing", "comments": "2025年度に設置に向けた測量業務を実施(設置時期・方式は未発表)"}
+        ],
+        "sources": [
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 24,
+        "stationName": "住吉",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2026年3月29日使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2026年3月29日使用開始"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道ニュースリリース「住吉駅が「安全・便利で快適な駅」に生まれ変わります～エレベーター・ホームドアを3月29日(日)から供用開始～」(2026-03-06)", "url": "https://www.hanshin.co.jp/press/docs/20260306_sumiyoshi_st.pdf"},
+            {"title": "阪神電気鉄道「安全報告書2026」ホームの安全対策(2025年度に甲子園駅全ホーム・元町駅・住吉駅・鳴尾・武庫川女子大前駅の設置完了、各駅のタイプ)", "url": "https://hanshin.co.jp/safety/report/pdf/2026/anzen_6.pdf"}
+        ]
+    },
+    {
+        "stationId": 25,
+        "stationName": "御影",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 26,
+        "stationName": "石屋川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 27,
+        "stationName": "新在家",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 28,
+        "stationName": "大石",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 29,
+        "stationName": "西灘",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 30,
+        "stationName": "岩屋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 31,
+        "stationName": "春日野道",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 32,
+        "stationName": "神戸三宮",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2021年2月11日使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "rope", "comments": "2022年春使用開始"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal", "comments": "2021年2月11日使用開始"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道ニュースリリース「神戸三宮駅の可動式ホーム柵(1番線・3番線)の供用を開始します」(2021-02-04)", "url": "https://www.hanshin.co.jp/company/press/pdf/20210204-sannomiya-kadoushikisaku.pdf"},
+            {"title": "阪神電気鉄道ニュースリリース(神戸三宮駅2番線への昇降ロープ式ホーム柵設置)(2020-06-30)", "url": "https://www.hanshin.co.jp/company/press/pdf/20200630-sannomiya-home.pdf"},
+            {"title": "阪神電気鉄道「安全報告書2026」ホームの安全対策(2025年度に甲子園駅全ホーム・元町駅・住吉駅・鳴尾・武庫川女子大前駅の設置完了、各駅のタイプ)", "url": "https://hanshin.co.jp/safety/report/pdf/2026/anzen_6.pdf"}
+        ]
+    },
+    {
+        "stationId": 33,
+        "stationName": "元町",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "light", "comments": "2025年度使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "light", "comments": "2025年度使用開始"}
+        ],
+        "sources": [
+            {"title": "阪神電気鉄道「安全報告書2026」ホームの安全対策(2025年度に甲子園駅全ホーム・元町駅・住吉駅・鳴尾・武庫川女子大前駅の設置完了、各駅のタイプ)", "url": "https://hanshin.co.jp/safety/report/pdf/2026/anzen_6.pdf"},
+            {"title": "国土交通省近畿運輸局掲載 阪神電気鉄道「鉄道駅バリアフリー料金制度における整備等計画の進捗状況について」(2025年度実績、2026-06公表)", "url": "https://wwwtb.mlit.go.jp/kinki/content/000380932.txt"}
+        ]
+    },
+    {
+        "stationId": 34,
+        "stationName": "出来島",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 35,
+        "stationName": "福",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 36,
+        "stationName": "伝法",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 37,
+        "stationName": "千鳥橋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 38,
+        "stationName": "西九条",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 39,
+        "stationName": "九条",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 40,
+        "stationName": "ドーム前",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 41,
+        "stationName": "桜川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 42,
+        "stationName": "大阪難波",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 43,
+        "stationName": "東鳴尾",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 44,
+        "stationName": "洲先",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 45,
+        "stationName": "武庫川団地前",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    }
+]

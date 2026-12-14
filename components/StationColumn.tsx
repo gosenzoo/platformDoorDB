@@ -1,6 +1,7 @@
 import { findDoorIconFile } from "@/lib/doorIcon";
 import { getPlatformsPerColumn, getStationColumns } from "@/lib/layout";
 import type { ColorDef, Params, Station } from "@/lib/types";
+import PlatformCell from "@/components/PlatformCell";
 
 export default function StationColumn({
   station,
@@ -42,34 +43,19 @@ export default function StationColumn({
               {column.map((platform, i) => {
                 const icon = findDoorIconFile(platform.doorType);
                 return (
-                  <div
+                  <PlatformCell
                     key={`${platform.num}-${i}`}
-                    className={
-                      "flex flex-shrink-0 items-center justify-between border-b border-r border-zinc-400 px-1.5" +
-                      (isFirstColumn ? " border-l" : "")
-                    }
-                    style={{
-                      height: params.platformCellHeight,
-                      backgroundColor: colorDef[platform.doorCondition]?.color ?? "transparent",
-                    }}
-                  >
-                    <span className="text-sm font-medium text-zinc-900">
-                      {platform.num}
-                    </span>
-                    {icon && (
-                      <img
-                        src={`/api/doorImg/${encodeURIComponent(platform.doorType)}`}
-                        alt={platform.doorType}
-                        width={iconSize}
-                        height={iconSize}
-                        style={{
-                          width: iconSize,
-                          height: iconSize,
-                          marginRight: params.doorIconOffset,
-                        }}
-                      />
-                    )}
-                  </div>
+                    stationName={station.name}
+                    platform={platform}
+                    sources={station.sources ?? []}
+                    statusText={colorDef[platform.doorCondition]?.explanation ?? platform.doorCondition}
+                    iconSrc={icon ? `/api/doorImg/${encodeURIComponent(platform.doorType)}` : null}
+                    iconSize={iconSize}
+                    doorIconOffset={params.doorIconOffset}
+                    cellHeight={params.platformCellHeight}
+                    isFirstColumn={isFirstColumn}
+                    backgroundColor={colorDef[platform.doorCondition]?.color ?? "transparent"}
+                  />
                 );
               })}
             </div>

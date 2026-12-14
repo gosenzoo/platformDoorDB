@@ -3,34 +3,41 @@
         "stationId": 1,
         "stationName": "大阪梅田",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "1降", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2降", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3降", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4降", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "5降", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "6", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "6降", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "7", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "7降", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "8", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "8降", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "9", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "9降", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "1降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "2降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "3", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "3降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "4", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "4降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "5", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "5降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "6", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "6降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "7", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "7降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "8", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "8降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "9", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"},
+            {"num": "9降", "doorCondition": "schemed", "doorType": "normal", "comments": "全ホームに設置予定。2031年頃から順次工事"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「『大阪梅田駅の将来のありたい姿』を策定 2026年1月よりリニューアル工事に着手」(2025-11-26)", "url": "https://newscast.jp/smart/news/6634090"},
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"}
         ]
     },
     {
         "stationId": 2,
         "stationName": "中津",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "3", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "4", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
@@ -39,10 +46,15 @@
         "platforms": [
             {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
             {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "running", "doorType": "normal"},
-            {"num": "4", "doorCondition": "running", "doorType": "normal"},
-            {"num": "5", "doorCondition": "running", "doorType": "normal"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal", "comments": "2018年9月使用開始"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal", "comments": "2019年2月使用開始"},
+            {"num": "5", "doorCondition": "running", "doorType": "normal", "comments": "2019年3月使用開始"},
             {"num": "6", "doorCondition": "nothing", "doorType": "nothing"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「十三駅3・4・5号線に可動式ホーム柵を設置しました」", "url": "https://www.hankyu.co.jp/en/story/report/platform-door2.html"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
@@ -58,42 +70,62 @@
         "stationName": "園田",
         "platforms": [
             {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "construction", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "construction", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "construction", "doorType": "normal", "comments": "2026年度中に供用開始予定。2026年10月に稼働開始との未確認情報あり"},
+            {"num": "4", "doorCondition": "construction", "doorType": "normal", "comments": "2026年度中に供用開始予定。2026年10月に稼働開始との未確認情報あり"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"},
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"}
         ]
     },
     {
         "stationId": 6,
         "stationName": "塚口",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"},
-            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2026年4月使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2026年4月使用開始"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「2021年度〜2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/5years.pdf"},
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "号外NET尼崎「阪急塚口駅にホームドア 2026年4月23日より供用開始」(2026-02-18)", "url": "https://amagasaki.goguynet.jp/2026/02/18/hankyu-tsukaguchi-homedoor-20260423/"}
         ]
     },
     {
         "stationId": 7,
         "stationName": "武庫之荘",
         "platforms": [
-            {"num": "1", "doorCondition": "construction", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "construction", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2026年9月11日使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2026年9月11日使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"},
+            {"title": "号外NET尼崎「武庫之荘駅にホームドア 2026年9月より供用開始」(2026-07-10)", "url": "https://amagasaki.goguynet.jp/2026/07/10/hankyu-mukonoso-homedoor-20260911/"}
         ]
     },
     {
         "stationId": 8,
         "stationName": "西宮北口",
         "platforms": [
-            {"num": "1降", "doorCondition": "running", "doorType": "normal"},
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
+            {"num": "1降", "doorCondition": "running", "doorType": "normal", "comments": "2024年度使用開始"},
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2024年度使用開始"},
             {"num": "2", "doorCondition": "running", "doorType": "normal"},
             {"num": "3", "doorCondition": "running", "doorType": "normal"},
             {"num": "4", "doorCondition": "running", "doorType": "normal"},
             {"num": "4降", "doorCondition": "running", "doorType": "normal"},
-            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
             {"num": "6", "doorCondition": "nothing", "doorType": "nothing"},
             {"num": "7", "doorCondition": "nothing", "doorType": "nothing"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組報告書(鉄道駅)」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumi_eki.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2025年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2025_torikumikeikaku.pdf"},
+            {"title": "阪急電鉄「安全報告書2025」ホーム柵設置駅一覧", "url": "https://www.hankyu.co.jp/company/approach/anzen/2025_anzenreport_04.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
         ]
     },
     {
@@ -102,7 +134,10 @@
         "platforms": [
             {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
             {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組報告書(鉄道駅)」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumi_eki.pdf"}
         ]
     },
     {
@@ -134,7 +169,7 @@
         "stationName": "六甲",
         "platforms": [
             {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
         ]
     },
     {
@@ -149,117 +184,170 @@
         "stationId": 15,
         "stationName": "春日野道",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2023年3月使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2023年3月使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumikeikaku.pdf"},
+            {"title": "阪急電鉄「安全報告書2025」ホーム柵設置駅一覧", "url": "https://www.hankyu.co.jp/company/approach/anzen/2025_anzenreport_04.pdf"}
         ]
     },
     {
         "stationId": 16,
         "stationName": "神戸三宮",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"},
-            {"num": "3", "doorCondition": "running", "doorType": "normal"},
-            {"num": "4", "doorCondition": "running", "doorType": "normal"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2020年度使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2020年度使用開始"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal", "comments": "2020年度使用開始"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal", "comments": "2020年度使用開始"}
+        ],
+        "sources": [
+            {"title": "神戸新聞NEXT「乗客安心、ホーム柵の使用始まる 阪急神戸三宮駅」(2020-10)", "url": "https://www.kobe-np.co.jp/news/sougou/202010/0013771313.shtml"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumikeikaku.pdf"},
+            {"title": "阪急電鉄「安全報告書2025」ホーム柵設置駅一覧", "url": "https://www.hankyu.co.jp/company/approach/anzen/2025_anzenreport_04.pdf"}
         ]
     },
     {
         "stationId": 17,
         "stationName": "三国",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 18,
         "stationName": "庄内",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "construction", "doorType": "normal", "comments": "工事期間2026年5月〜2028年3月末(予定)。対象番線の内訳は未確認"},
+            {"num": "2", "doorCondition": "construction", "doorType": "normal", "comments": "工事期間2026年5月〜2028年3月末(予定)。対象番線の内訳は未確認"},
+            {"num": "3", "doorCondition": "construction", "doorType": "normal", "comments": "工事期間2026年5月〜2028年3月末(予定)。対象番線の内訳は未確認"},
+            {"num": "4", "doorCondition": "construction", "doorType": "normal", "comments": "工事期間2026年5月〜2028年3月末(予定)。対象番線の内訳は未確認"}
+        ],
+        "sources": [
+            {"title": "TOKK関西(dメニューニュース)「阪急庄内駅にホーム柵設置へ」(2026-05-15)", "url": "https://topics.smt.docomo.ne.jp/article/tokkhankyu/trend/tokkhankyu-227156"},
+            {"title": "号外NET豊中「阪急庄内駅にも可動式ホーム柵 2028年3月末に完成予定」(2026-05-20)", "url": "https://toyonaka.goguynet.jp/2026/05/20/shonai-kadoushiki-home-saku/"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 19,
         "stationName": "服部天神",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 20,
         "stationName": "曽根",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "3", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "4", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 21,
         "stationName": "岡町",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 22,
         "stationName": "豊中",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2026年7月使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2026年7月使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"},
+            {"title": "号外NET豊中「阪急豊中駅の可動式ホーム柵は7月2日から供用開始」(2026-05-09)", "url": "https://toyonaka.goguynet.jp/2026/05/09/kadoushiki-home-saku/"}
         ]
     },
     {
         "stationId": 23,
         "stationName": "蛍池",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2024年度使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2024年度使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組報告書(鉄道駅)」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumi_eki.pdf"},
+            {"title": "阪急電鉄「安全報告書2025」ホーム柵設置駅一覧", "url": "https://www.hankyu.co.jp/company/approach/anzen/2025_anzenreport_04.pdf"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 24,
         "stationName": "石橋阪大前",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"},
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"},
             {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
             {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
             {"num": "5降", "doorCondition": "nothing", "doorType": "nothing"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2025年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2025_torikumikeikaku.pdf"}
         ]
     },
     {
         "stationId": 25,
         "stationName": "池田",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 26,
         "stationName": "川西能勢口",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"},
-            {"num": "3", "doorCondition": "running", "doorType": "normal"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
         ]
     },
     {
         "stationId": 27,
         "stationName": "雲雀丘花屋敷",
         "platforms": [
-            {"num": "1", "doorCondition": "construction", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "construction", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "construction", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "construction", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "construction", "doorType": "normal", "comments": "2026年度中に供用開始予定"},
+            {"num": "2", "doorCondition": "construction", "doorType": "normal", "comments": "2026年度中に供用開始予定"},
+            {"num": "3", "doorCondition": "construction", "doorType": "normal", "comments": "2026年度中に供用開始予定"},
+            {"num": "4", "doorCondition": "construction", "doorType": "normal", "comments": "2026年度中に供用開始予定"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"},
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"}
         ]
     },
     {
@@ -324,38 +412,44 @@
         "stationId": 35,
         "stationName": "淡路",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
             {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
             {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"}
         ]
     },
     {
         "stationId": 36,
         "stationName": "上新庄",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 37,
         "stationName": "相川",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "3", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "4", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 38,
         "stationName": "正雀",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
             {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
             {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"}
         ]
     },
     {
@@ -370,18 +464,24 @@
         "stationId": 40,
         "stationName": "南茨木",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 41,
         "stationName": "茨木市",
         "platforms": [
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "3", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"},
+            {"num": "4", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)。対象番線の内訳は未公表"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
@@ -397,17 +497,25 @@
         "stationName": "富田",
         "platforms": [
             {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+            {"num": "3", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
         "stationId": 44,
         "stationName": "高槻市",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"},
-            {"num": "3", "doorCondition": "running", "doorType": "normal"},
-            {"num": "4", "doorCondition": "running", "doorType": "normal"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2026年3月31日使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2026年3月31日使用開始"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal", "comments": "2026年3月17日使用開始"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal", "comments": "2026年3月17日使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"},
+            {"title": "阪急電鉄「2021年度〜2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/5years.pdf"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
         ]
     },
     {
@@ -480,20 +588,28 @@
         "stationId": 53,
         "stationName": "桂",
         "platforms": [
-            {"num": "C", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"},
-            {"num": "3", "doorCondition": "running", "doorType": "normal"},
-            {"num": "4", "doorCondition": "running", "doorType": "normal"},
-            {"num": "5", "doorCondition": "running", "doorType": "normal"}
+            {"num": "C", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度中に供用開始予定(移動等円滑化取組計画書)"},
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2026年度中に供用開始予定"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2024年度使用開始"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal", "comments": "2024年度使用開始"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal", "comments": "2024年度使用開始"},
+            {"num": "5", "doorCondition": "running", "doorType": "normal", "comments": "2024年度使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組報告書(鉄道駅)」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumi_eki.pdf"},
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"}
         ]
     },
     {
         "stationId": 54,
         "stationName": "西京極",
         "platforms": [
-            {"num": "1", "doorCondition": "construction", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "construction", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "construction", "doorType": "normal", "comments": "工事期間2026年2月〜2027年9月頃(駅掲示)"},
+            {"num": "2", "doorCondition": "construction", "doorType": "normal", "comments": "工事期間2026年2月〜2027年9月頃(駅掲示)"}
+        ],
+        "sources": [
+            {"title": "撮り鉄ドットコム「阪急京都線 西京極駅にホームドア設置へ」(2025-12-24、駅掲出の工事告知を写したX投稿を掲載)", "url": "https://xn--nbkw38mlu2a.com/2025/12/24/%E9%98%AA%E6%80%A5%E4%BA%AC%E9%83%BD%E7%B7%9A%E3%80%80%E8%A5%BF%E4%BA%AC%E6%A5%B5%E9%A7%85%E3%81%AB%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%89%E3%82%A2%E8%A8%AD%E7%BD%AE%E3%81%B8/"}
         ]
     },
     {
@@ -516,17 +632,315 @@
         "stationId": 57,
         "stationName": "烏丸",
         "platforms": [
-            {"num": "1", "doorCondition": "construction", "doorType": "nothing"},
-            {"num": "2", "doorCondition": "construction", "doorType": "nothing"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2026年11月使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2026年11月使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"},
+            {"title": "2nd-train鉄道ニュース「【阪急】京都線烏丸駅で可動式ホーム柵の運用が開始」(2026-11-24、現地写真あり)", "url": "https://2nd-train.net/topics/article/80187/"}
         ]
     },
     {
         "stationId": 58,
         "stationName": "京都河原町",
         "platforms": [
-            {"num": "1", "doorCondition": "running", "doorType": "normal"},
-            {"num": "2", "doorCondition": "running", "doorType": "normal"},
-            {"num": "3", "doorCondition": "running", "doorType": "normal"}
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal", "comments": "2025年度使用開始"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 59,
+        "stationName": "宝塚南口",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 60,
+        "stationName": "逆瀬川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 61,
+        "stationName": "小林",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 62,
+        "stationName": "仁川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 63,
+        "stationName": "甲東園",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 64,
+        "stationName": "門戸厄神",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 65,
+        "stationName": "阪神国道",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組報告書(鉄道駅)」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumi_eki.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 66,
+        "stationName": "今津",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組報告書(鉄道駅)」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumi_eki.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 67,
+        "stationName": "稲野",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2023年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2023_torikumikeikaku.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 68,
+        "stationName": "新伊丹",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2023年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2023_torikumikeikaku.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 69,
+        "stationName": "伊丹",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2023年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2023_torikumikeikaku.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 70,
+        "stationName": "苦楽園口",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組報告書(鉄道駅)」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumi_eki.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 71,
+        "stationName": "甲陽園",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「移動等円滑化取組報告書(鉄道駅)」(2024年度)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2024_torikumi_eki.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 72,
+        "stationName": "桜井",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 73,
+        "stationName": "牧落",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 74,
+        "stationName": "箕面",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を設置済み(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄「2025年度 バリアフリー整備等実績」(鉄道駅バリアフリー料金制度)", "url": "https://www.hankyu.co.jp/story/barrierfree/pdf/2025.pdf"},
+            {"title": "阪急電鉄「安全報告書2026」ホーム柵設置状況図", "url": "https://www.hankyu.co.jp/company/approach/anzen/2026_anzenreport_04.pdf"}
+        ]
+    },
+    {
+        "stationId": 75,
+        "stationName": "天神橋筋六丁目",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "Osaka Metro管理駅(堺筋線ホーム)"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "Osaka Metro管理駅(堺筋線ホーム)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    },
+    {
+        "stationId": 76,
+        "stationName": "柴島",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 77,
+        "stationName": "下新庄",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 78,
+        "stationName": "吹田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 79,
+        "stationName": "豊津",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 80,
+        "stationName": "関大前",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2030年度末までに可動式ホーム柵を整備予定(大阪府資料)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定)", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    },
+    {
+        "stationId": 81,
+        "stationName": "千里山",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 82,
+        "stationName": "南千里",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 83,
+        "stationName": "山田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 84,
+        "stationName": "北千里",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 85,
+        "stationName": "上桂",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を2026年度中に設置予定(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を2026年度中に設置予定(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"}
+        ]
+    },
+    {
+        "stationId": 86,
+        "stationName": "松尾大社",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を2026年度中に設置予定(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を2026年度中に設置予定(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"}
+        ]
+    },
+    {
+        "stationId": 87,
+        "stationName": "嵐山",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を2026年度中に設置予定(可動扉なし)"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing", "comments": "センサ付きホーム固定柵を2026年度中に設置予定(可動扉なし)"}
+        ],
+        "sources": [
+            {"title": "阪急電鉄ニュースリリース「2026年度 鉄道事業設備投資計画」(2026-05-20)", "url": "https://www.hankyu-hanshin.co.jp/release/2026/05/130833737e0cc1d278cf8bf82cc5d2f6dd60d971.pdf"},
+            {"title": "阪急電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.hankyu.co.jp/company/approach/barrierfree/pdf/2026_torikumikeikaku.pdf"}
         ]
     }
 ]

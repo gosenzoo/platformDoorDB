@@ -1,0 +1,926 @@
+[
+    {
+        "stationId": 1,
+        "stationName": "難波",
+        "platforms": [
+            {"num": "0", "doorCondition": "nothing", "doorType": "nothing", "comments": "観光列車「GRAN天空」専用(旧1番線降車ホーム、2026年4月使用開始)"},
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "大開口ホーム柵。2019年3月16日使用開始"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "6", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "6降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "7", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "7降", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "8", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "9", "doorCondition": "nothing", "doorType": "nothing"}
+        ],
+        "sources": [
+            {"title": "南海電鉄ニュースリリース「難波駅でのホームドア運用開始について」(2019-03-12)", "url": "https://www.nankai.co.jp/library/company/news/pdf/190312.pdf"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定) 設置駅一覧・各社の整備検討状況", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    },
+    {
+        "stationId": 2,
+        "stationName": "新今宮",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 3,
+        "stationName": "天下茶屋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 4,
+        "stationName": "岸里玉出",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "6", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 5,
+        "stationName": "粉浜",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 6,
+        "stationName": "住吉大社",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 7,
+        "stationName": "住ノ江",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 8,
+        "stationName": "七道",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 9,
+        "stationName": "堺",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 10,
+        "stationName": "湊",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 11,
+        "stationName": "石津川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 12,
+        "stationName": "諏訪ノ森",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 13,
+        "stationName": "浜寺公園",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 14,
+        "stationName": "羽衣",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 15,
+        "stationName": "高石",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 16,
+        "stationName": "北助松",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 17,
+        "stationName": "松ノ浜",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 18,
+        "stationName": "泉大津",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 19,
+        "stationName": "忠岡",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 20,
+        "stationName": "春木",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 21,
+        "stationName": "和泉大宮",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 22,
+        "stationName": "岸和田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 23,
+        "stationName": "蛸地蔵",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 24,
+        "stationName": "貝塚",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 25,
+        "stationName": "二色浜",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 26,
+        "stationName": "鶴原",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 27,
+        "stationName": "井原里",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 28,
+        "stationName": "泉佐野",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 29,
+        "stationName": "羽倉崎",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 30,
+        "stationName": "吉見ノ里",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 31,
+        "stationName": "岡田浦",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 32,
+        "stationName": "樽井",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 33,
+        "stationName": "尾崎",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 34,
+        "stationName": "鳥取ノ荘",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 35,
+        "stationName": "箱作",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 36,
+        "stationName": "淡輪",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 37,
+        "stationName": "みさき公園",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 38,
+        "stationName": "孝子",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 39,
+        "stationName": "和歌山大学前",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 40,
+        "stationName": "紀ノ川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 41,
+        "stationName": "和歌山市",
+        "platforms": [
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "6", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "7", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 42,
+        "stationName": "今宮戎",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 43,
+        "stationName": "萩ノ茶屋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 44,
+        "stationName": "帝塚山",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 45,
+        "stationName": "住吉東",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 46,
+        "stationName": "沢ノ町",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 47,
+        "stationName": "我孫子前",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 48,
+        "stationName": "浅香山",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 49,
+        "stationName": "堺東",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 50,
+        "stationName": "三国ヶ丘",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 51,
+        "stationName": "百舌鳥八幡",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 52,
+        "stationName": "中百舌鳥",
+        "platforms": [
+            {"num": "1", "doorCondition": "construction", "doorType": "nothing", "comments": "2026年度設置完了予定(2025年度工事着手)"},
+            {"num": "2", "doorCondition": "construction", "doorType": "normal", "comments": "2027年度設置予定(2025年度工事着手、2026年度は可動式ホーム柵本体製作)"},
+            {"num": "3", "doorCondition": "running", "doorType": "normal", "comments": "大開口ホーム柵。2025年3月12日使用開始"},
+            {"num": "4", "doorCondition": "running", "doorType": "normal", "comments": "大開口ホーム柵。2024年3月12日使用開始"}
+        ],
+        "sources": [
+            {"title": "南海電鉄・泉北高速鉄道ニュースリリース「中百舌鳥駅4番線ホームのホームドアが稼働します」(2024-03-05)", "url": "https://www.nankai.co.jp/lib/company/news/pdf/240304.pdf"},
+            {"title": "鉄道ファンrailf.jp「南海・泉北高速,中百舌鳥駅3番線ホームのホームドアを3月12日から稼働開始」(2025-03-07)", "url": "https://railf.jp/news/2025/03/07/000500.html"},
+            {"title": "南海電鉄ニュースリリース「2026年度鉄道事業設備投資計画」(2026-05-14)", "url": "https://www.nankai.co.jp/lib/company/news/pdf/20260514.pdf"},
+            {"title": "南海電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.nankai.co.jp/lib/company/ir/enkatsuka/pdf/keikaku_r8.pdf"},
+            {"title": "南海電鉄公式X「2025年度の鉄道設備投資計画① 中百舌鳥駅1・2番線においてホームドア設置に向けた工事に着手」", "url": "https://x.com/nankai_official/status/1929342206235537801"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定) 設置駅一覧・各社の整備検討状況", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    },
+    {
+        "stationId": 53,
+        "stationName": "白鷺",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 54,
+        "stationName": "初芝",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 55,
+        "stationName": "萩原天神",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 56,
+        "stationName": "北野田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 57,
+        "stationName": "狭山",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 58,
+        "stationName": "大阪狭山市",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 59,
+        "stationName": "金剛",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 60,
+        "stationName": "滝谷",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 61,
+        "stationName": "千代田",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 62,
+        "stationName": "河内長野",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 63,
+        "stationName": "三日市町",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 64,
+        "stationName": "美加の台",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 65,
+        "stationName": "千早口",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 66,
+        "stationName": "天見",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 67,
+        "stationName": "紀見峠",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 68,
+        "stationName": "林間田園都市",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 69,
+        "stationName": "御幸辻",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 70,
+        "stationName": "橋本",
+        "platforms": [
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "5", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 71,
+        "stationName": "紀伊清水",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 72,
+        "stationName": "学文路",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 73,
+        "stationName": "九度山",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 74,
+        "stationName": "高野下",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 75,
+        "stationName": "下古沢",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 76,
+        "stationName": "上古沢",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 77,
+        "stationName": "紀伊細川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 78,
+        "stationName": "紀伊神谷",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 79,
+        "stationName": "極楽橋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "3", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 80,
+        "stationName": "汐見橋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 81,
+        "stationName": "芦原町",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 82,
+        "stationName": "木津川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 83,
+        "stationName": "津守",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 84,
+        "stationName": "西天下茶屋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 85,
+        "stationName": "りんくうタウン",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "4", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 86,
+        "stationName": "関西空港",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 87,
+        "stationName": "伽羅橋",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 88,
+        "stationName": "高師浜",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 89,
+        "stationName": "深日町",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 90,
+        "stationName": "深日港",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 91,
+        "stationName": "多奈川",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 92,
+        "stationName": "東松江",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 93,
+        "stationName": "中松江",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 94,
+        "stationName": "八幡前",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 95,
+        "stationName": "西ノ庄",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 96,
+        "stationName": "二里ヶ浜",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 97,
+        "stationName": "磯ノ浦",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 98,
+        "stationName": "加太",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 99,
+        "stationName": "和歌山港",
+        "platforms": [
+            {"num": "1", "doorCondition": "nothing", "doorType": "nothing"},
+            {"num": "2", "doorCondition": "nothing", "doorType": "nothing"}
+        ]
+    },
+    {
+        "stationId": 100,
+        "stationName": "深井",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "nothing", "comments": "整備計画を順次進める駅として公表(時期未定)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "nothing", "comments": "整備計画を順次進める駅として公表(時期未定)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定) 設置駅一覧・各社の整備検討状況", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    },
+    {
+        "stationId": 101,
+        "stationName": "泉ケ丘",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "normal", "comments": "2027年度設置予定(2026年度は可動式ホーム柵本体製作)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "normal", "comments": "2027年度設置予定(2026年度は可動式ホーム柵本体製作)"}
+        ],
+        "sources": [
+            {"title": "南海電鉄「移動等円滑化取組計画書」(2026-06-16)", "url": "https://www.nankai.co.jp/lib/company/ir/enkatsuka/pdf/keikaku_r8.pdf"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定) 設置駅一覧・各社の整備検討状況", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    },
+    {
+        "stationId": 102,
+        "stationName": "栂・美木多",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "nothing", "comments": "整備計画を順次進める駅として公表(時期未定)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "nothing", "comments": "整備計画を順次進める駅として公表(時期未定)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定) 設置駅一覧・各社の整備検討状況", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    },
+    {
+        "stationId": 103,
+        "stationName": "光明池",
+        "platforms": [
+            {"num": "1", "doorCondition": "schemed", "doorType": "nothing", "comments": "整備計画を順次進める駅として公表(時期未定)"},
+            {"num": "2", "doorCondition": "schemed", "doorType": "nothing", "comments": "整備計画を順次進める駅として公表(時期未定)"}
+        ],
+        "sources": [
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定) 設置駅一覧・各社の整備検討状況", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    },
+    {
+        "stationId": 104,
+        "stationName": "和泉中央",
+        "platforms": [
+            {"num": "1", "doorCondition": "running", "doorType": "normal", "comments": "大開口ホーム柵。2024年7月20日使用開始"},
+            {"num": "2", "doorCondition": "running", "doorType": "normal", "comments": "大開口ホーム柵。2024年8月3日使用開始"}
+        ],
+        "sources": [
+            {"title": "鉄道ファンrailf.jp「泉北高速,和泉中央駅のホームドアを7月20日から順次稼働」(2024-07-13)", "url": "https://railf.jp/news/2024/07/13/165200.html"},
+            {"title": "大阪府「大阪府内の駅ホームにおける安全性向上の取組みについて」(令和8年4月改定) 設置駅一覧・各社の整備検討状況", "url": "https://www.pref.osaka.lg.jp/documents/35150/r8kaiteizenbun.pdf"}
+        ]
+    }
+]

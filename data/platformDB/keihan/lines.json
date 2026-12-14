@@ -1,0 +1,26 @@
+{
+    "keihan-main": {
+        "lineName": "京阪本線・鴨東線",
+        "stationIdList": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+    },
+    "keihan-nakanoshima": {
+        "lineName": "京阪中之島線",
+        "stationIdList": [43, 44, 45, 46, 3]
+    },
+    "keihan-katano": {
+        "lineName": "京阪交野線",
+        "stationIdList": [21, 47, 48, 49, 50, 51, 52, 53]
+    },
+    "keihan-uji": {
+        "lineName": "京阪宇治線",
+        "stationIdList": [28, 54, 55, 56, 57, 58, 59, 60]
+    },
+    "keihan-keishin": {
+        "lineName": "京阪京津線",
+        "stationIdList": [61, 62, 63, 64, 65, 66, 67]
+    },
+    "keihan-ishiyamasakamoto": {
+        "lineName": "京阪石山坂本線",
+        "stationIdList": [68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 67, 79, 80, 81, 82, 83, 84, 85, 86, 87]
+    }
+}

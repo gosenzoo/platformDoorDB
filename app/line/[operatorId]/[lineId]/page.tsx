@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getColorDef, getLineData, getParams } from "@/lib/data";
 import LineDiagram from "@/components/LineDiagram";
 import ColorLegend from "@/components/ColorLegend";
+import PlatformPopupProvider from "@/components/PlatformPopupProvider";
 
 export default async function LinePage({
   params,
@@ -39,7 +40,9 @@ export default async function LinePage({
         <ColorLegend colorDef={colorDef} />
       </header>
       <main className="flex-1 overflow-auto p-6">
-        <LineDiagram lineData={lineData} params={paramDef} colorDef={colorDef} />
+        <PlatformPopupProvider>
+          <LineDiagram lineData={lineData} params={paramDef} colorDef={colorDef} />
+        </PlatformPopupProvider>
       </main>
     </div>
   );

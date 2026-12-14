@@ -97,7 +97,7 @@ export function getLineData(operatorId: string, lineId: string): LineData | null
   const data: Station[] = line.stationIdList
     .map((id) => stationById.get(id))
     .filter((s): s is StationRecord => s !== undefined)
-    .map((s) => ({ name: s.stationName, platforms: s.platforms }));
+    .map((s) => ({ name: s.stationName, platforms: s.platforms, sources: s.sources }));
 
   return { lineName: line.lineName, data };
 }
